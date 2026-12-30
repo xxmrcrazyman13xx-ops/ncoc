@@ -1,0 +1,6 @@
+{
+  "name": "Cavite National High School",
+  "description": "Official-style school portal layout for Cavite National High School featuring academic tracks, news and announcements, student and staff portal preview, online enrollment form, and campus contact directory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

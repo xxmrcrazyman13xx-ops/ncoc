@@ -1,0 +1,362 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-sage-950: #1E2E23;
+  --color-sage-900: #2C4334;
+  --color-sage-800: #3D5B47;
+  --color-sage-700: #4E6E58;
+  --color-sage-600: #61856B;
+  --color-sage-200: #D5E2D8;
+  --color-sage-100: #EBF1EC;
+  --color-sage-50: #F4F7F4;
+}
+
+/* Every occasion theme harmonizes both the left navigation menu and the main content area */
+:root,
+[data-occasion="sage"] {
+  --occ-accent: #4E6E58;
+  --occ-accent-dark: #354F3D;
+  --occ-soft-bg: #EFF4F0;
+  --occ-soft-border: #D4E0D7;
+  --occ-band-bg: #36503E;
+  --occ-band-overlay: rgba(34, 54, 41, 0.78);
+  --occ-highlight: #D9E6BC;
+  --occ-blob-1: rgba(122, 163, 134, 0.16);
+  --occ-blob-2: rgba(196, 212, 178, 0.22);
+  --occ-sidebar-bg: #F4F7F4;
+  --occ-sidebar-border: #D5E2D8;
+  --occ-sidebar-divider: #DCE6DE;
+  --occ-sidebar-text: #354E3D;
+  --occ-sidebar-heading: #2C4334;
+  --occ-sidebar-muted: #5B7563;
+  --occ-sidebar-hover: #E5ECE6;
+  --occ-sidebar-active-bg: #4E6E58;
+  --occ-sidebar-active-text: #FFFFFF;
+}
+
+[data-occasion="womens-month"] {
+  --occ-accent: #A83E58;
+  --occ-accent-dark: #7A293D;
+  --occ-soft-bg: #FDF2F5;
+  --occ-soft-border: #F2D4DC;
+  --occ-band-bg: #6F2438;
+  --occ-band-overlay: rgba(94, 28, 46, 0.76);
+  --occ-highlight: #FBCFE0;
+  --occ-blob-1: rgba(219, 102, 136, 0.18);
+  --occ-blob-2: rgba(247, 186, 204, 0.28);
+  --occ-sidebar-bg: #FDF3F6;
+  --occ-sidebar-border: #EFCFD8;
+  --occ-sidebar-divider: #F2D9E0;
+  --occ-sidebar-text: #6E2B3E;
+  --occ-sidebar-heading: #591E2F;
+  --occ-sidebar-muted: #8C4D5E;
+  --occ-sidebar-hover: #F7E1E8;
+  --occ-sidebar-active-bg: #A83E58;
+  --occ-sidebar-active-text: #FFFFFF;
+}
+
+[data-occasion="christmas"] {
+  --occ-accent: #2C5E44;
+  --occ-accent-dark: #1E422F;
+  --occ-soft-bg: #EEF4F0;
+  --occ-soft-border: #CFE0D5;
+  --occ-band-bg: #1E3E2E;
+  --occ-band-overlay: rgba(24, 52, 38, 0.78);
+  --occ-highlight: #F2DFAC;
+  --occ-blob-1: rgba(186, 52, 52, 0.12);
+  --occ-blob-2: rgba(218, 178, 86, 0.18);
+  --occ-sidebar-bg: #EEF4F1;
+  --occ-sidebar-border: #C9DDD1;
+  --occ-sidebar-divider: #D6E4DB;
+  --occ-sidebar-text: #254A36;
+  --occ-sidebar-heading: #193828;
+  --occ-sidebar-muted: #4C705C;
+  --occ-sidebar-hover: #DEEBE3;
+  --occ-sidebar-active-bg: #9C2F2F;
+  --occ-sidebar-active-text: #FFFFFF;
+}
+
+[data-occasion="anniversary"] {
+  --occ-accent: #8A6714;
+  --occ-accent-dark: #5F460C;
+  --occ-soft-bg: #FBF7EC;
+  --occ-soft-border: #EBE0BE;
+  --occ-band-bg: #4C3B14;
+  --occ-band-overlay: rgba(66, 51, 16, 0.78);
+  --occ-highlight: #F6E2A1;
+  --occ-blob-1: rgba(208, 166, 58, 0.18);
+  --occ-blob-2: rgba(122, 163, 134, 0.16);
+  --occ-sidebar-bg: #FBF7EE;
+  --occ-sidebar-border: #E8DAB6;
+  --occ-sidebar-divider: #EDE2C5;
+  --occ-sidebar-text: #5C4613;
+  --occ-sidebar-heading: #47340A;
+  --occ-sidebar-muted: #7F6832;
+  --occ-sidebar-hover: #F3EAD3;
+  --occ-sidebar-active-bg: #8A6714;
+  --occ-sidebar-active-text: #FFFFFF;
+}
+
+[data-occasion="easter"] {
+  --occ-accent: #52735D;
+  --occ-accent-dark: #385241;
+  --occ-soft-bg: #F4F8F2;
+  --occ-soft-border: #D9E5D5;
+  --occ-band-bg: #3C5544;
+  --occ-band-overlay: rgba(48, 69, 55, 0.75);
+  --occ-highlight: #F6EBBA;
+  --occ-blob-1: rgba(235, 214, 148, 0.22);
+  --occ-blob-2: rgba(154, 191, 164, 0.2);
+  --occ-sidebar-bg: #F4F8F3;
+  --occ-sidebar-border: #D5E3D1;
+  --occ-sidebar-divider: #DFE9DC;
+  --occ-sidebar-text: #3A5442;
+  --occ-sidebar-heading: #2B4232;
+  --occ-sidebar-muted: #5C7764;
+  --occ-sidebar-hover: #E5EFE2;
+  --occ-sidebar-active-bg: #52735D;
+  --occ-sidebar-active-text: #FFFFFF;
+}
+
+[data-occasion="thanksgiving"] {
+  --occ-accent: #8E5225;
+  --occ-accent-dark: #633818;
+  --occ-soft-bg: #FAF3EB;
+  --occ-soft-border: #E8D3BF;
+  --occ-band-bg: #543018;
+  --occ-band-overlay: rgba(74, 41, 19, 0.78);
+  --occ-highlight: #F5CFA0;
+  --occ-blob-1: rgba(204, 122, 54, 0.18);
+  --occ-blob-2: rgba(122, 163, 134, 0.14);
+  --occ-sidebar-bg: #FAF3EB;
+  --occ-sidebar-border: #E5CEB8;
+  --occ-sidebar-divider: #ECDAC8;
+  --occ-sidebar-text: #633818;
+  --occ-sidebar-heading: #4E2A10;
+  --occ-sidebar-muted: #885C3A;
+  --occ-sidebar-hover: #F1E3D4;
+  --occ-sidebar-active-bg: #8E5225;
+  --occ-sidebar-active-text: #FFFFFF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+    color: #212B24;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #4E6E58;
+    outline-offset: 2px;
+  }
+}
+
+/* Staggered GPU-composited ambient drifting blobs */
+@keyframes floatDriftA {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(20px, -24px, 0) scale(1.06);
+  }
+}
+
+@keyframes floatDriftB {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-22px, 18px, 0) scale(0.95);
+  }
+}
+
+@keyframes floatDriftC {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(16px, 20px, 0) scale(1.04);
+  }
+}
+
+@keyframes heartFloat {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.9) rotate(-8deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.7;
+  }
+  80% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate3d(18px, -110vh, 0) scale(1.1) rotate(12deg);
+    opacity: 0;
+  }
+}
+
+@keyframes heroZoom {
+  from {
+    transform: scale(1.05);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes parallaxShift {
+  from {
+    transform: translate3d(0, -14px, 0) scale(1.05);
+  }
+  to {
+    transform: translate3d(0, 16px, 0) scale(1.05);
+  }
+}
+
+.ambient-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(64px);
+  will-change: transform;
+}
+
+.ambient-drift-a {
+  animation: floatDriftA 13s ease-in-out infinite;
+}
+
+.ambient-drift-b {
+  animation: floatDriftB 17s ease-in-out -4s infinite;
+}
+
+.ambient-drift-c {
+  animation: floatDriftC 21s ease-in-out -8s infinite;
+}
+
+.heart-drift {
+  animation: heartFloat linear infinite;
+  will-change: transform, opacity;
+}
+
+@supports (animation-timeline: view()) {
+  .scroll-parallax-media {
+    animation: parallaxShift linear both;
+    animation-timeline: view();
+    animation-range: entry 0% exit 100%;
+    will-change: transform;
+  }
+}
+
+.animate-hero-zoom {
+  animation: heroZoom 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-up-delay {
+  animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.14s both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.24s both;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.24s ease-out both;
+}
+
+.animate-modal-enter {
+  animation: modalEnter 0.25s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-drawer-left {
+  animation: slideInLeft 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.reveal-hidden {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-zoom,
+  .animate-fade-up,
+  .animate-fade-up-delay,
+  .animate-fade-up-delay-2,
+  .animate-fade-in,
+  .animate-modal-enter,
+  .animate-drawer-left,
+  .ambient-drift-a,
+  .ambient-drift-b,
+  .ambient-drift-c,
+  .heart-drift,
+  .scroll-parallax-media {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .reveal-hidden,
+  .reveal-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
